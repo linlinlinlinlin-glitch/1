@@ -1,0 +1,188 @@
+角色图片来源
+本版图片已嵌入 index.html 和题库.json，离线可显示。
+图片在答对后揭晓；可在出题后台替换。
+角色及作品素材权利归原权利人所有。
+
+01 江户川柯南 / 名侦探柯南
+读卖电视台《名侦探柯南》角色介绍
+https://www.ytv.co.jp/conan/character/conan/
+02 哆啦A梦 / 哆啦A梦
+朝日电视台《哆啦A梦》角色介绍
+https://www.tv-asahi.co.jp/doraemon/character/
+03 蒙奇·D·路飞 / 航海王
+东映动画《ONE PIECE》官方介绍
+https://www.toei-animation.com/catalog/one-piece/
+04 七实 / 战双帕弥什
+战双帕弥什 BWIKI · 七实风暴立绘
+https://wiki.biligame.com/zspms/七实·风暴
+05 尤朵拉 / 炉石传说：酒馆战棋
+Hearthstone Wiki · 尤朵拉原画
+https://hearthstone.wiki.gg/wiki/Battlegrounds/Captain_Eudora
+06 今汐 / 鸣潮
+Wuthering Wiki《鸣潮》今汐角色图片
+https://wuthering.wiki/character_1304.html
+07 守岸人 / 鸣潮
+Game8《鸣潮》守岸人角色图片（裁切）
+https://game8.jp/meicho/631077
+08 格蕾丝 / 第五人格
+第五人格 BWIKI · 渔女立绘
+https://wiki.biligame.com/dwrg/渔女
+09 愚人金 / 第五人格
+第五人格 BWIKI · 愚人金立绘
+https://wiki.biligame.com/dwrg/愚人金
+10 虚构集 / 重返未来：1999
+重返未来：1999 BWIKI · 虚构集立绘
+https://wiki.biligame.com/reverse1999/虚构集
+11 阿莱夫 / 重返未来：1999
+重返未来：1999 BWIKI · 阿莱夫立绘
+https://wiki.biligame.com/reverse1999/阿莱夫
+12 艾因 / 时空中的绘旅人
+网易《时空中的绘旅人》官方网站 · 艾因立绘
+https://hlr.163.com/
+13 女主角（恋与制作人） / 恋与制作人
+MyAnimeList《恋与制作人》动画版女主角资料
+https://myanimelist.net/character/184501/Watashi
+14 浮士德 / 边狱巴士
+边狱公司 BWIKI · LCB罪人浮士德角色立绘
+https://wiki.biligame.com/limbuscompany/LCB罪人浮士德
+15 忍野忍 / 物语系列
+MyAnimeList《物语系列》角色资料
+https://myanimelist.net/character/23602/Shinobu_Oshino
+16 老君 / 罗小黑战记
+MyAnimeList《罗小黑战记》老君角色资料
+https://myanimelist.net/character/158652/Lao_Jun
+17 五条悟 / 咒术回战
+MyAnimeList《咒术回战》角色资料
+https://myanimelist.net/character/164471/Satoru_Gojou
+18 陆光 / 时光代理人
+MyAnimeList《时光代理人》角色资料
+https://myanimelist.net/character/196253/Guang_Lu
+19 程小时 / 时光代理人
+MyAnimeList《时光代理人》角色资料
+https://myanimelist.net/character/196252/Xiaoshi_Cheng
+20 芬子 / 枪械少女
+MyAnimeList《枪械少女》角色资料
+https://myanimelist.net/character/41452/FNC
+21 锦木千束 / 莉可丽丝
+MyAnimeList《莉可丽丝》角色资料
+https://myanimelist.net/character/204621/Chisato_Nishikigi
+22 藤井树（男） / 情书
+映画ポップコーン《Love Letter》少年藤井树剧照（裁切）
+https://eiga-pop.com/movie/5592/images
+23 藤井树（女） / 情书
+《Love Letter》4K 修复版官网 · 少女藤井树剧照（裁切）
+https://loveletter4k.jp/
+24 楚门·伯班克 / 楚门的世界
+Paramount《楚门的世界》官方宣传图（人物裁切）
+https://www.paramount.com/movies/the-truman-show
+25 炎龙侠 / 铠甲勇士
+快懂百科《铠甲勇士》炎龙侠角色图片
+https://www.baike.com/wikiid/442044326960889860
+26 织重夕 / 数分钟的欢呼
+MyAnimeList《数分钟的欢呼》角色资料
+https://myanimelist.net/character/241502/Yuu_Orie
+27 初音未来 / 初音未来 / Piapro Characters
+MyAnimeList《初音未来 / Piapro Characters》角色资料
+https://myanimelist.net/character/7156/Miku_Hatsune
+28 久城一弥 / GOSICK
+MyAnimeList《GOSICK》角色资料
+https://myanimelist.net/character/22724/Kazuya_Kujou
+29 西门官仁 / 王牌御史
+当乐《王牌御史》西门官仁角色档案
+https://ng.d.cn/wangpaiyvshi/news/detail_555617_1.html
+30 茅野枫 / 暗杀教室
+MyAnimeList《暗杀教室》角色资料
+https://myanimelist.net/character/85291/Kaede_Kayano
+31 阿拉丁 / 魔笛 MAGI
+MyAnimeList《魔笛 MAGI》角色资料
+https://myanimelist.net/character/41949/Aladdin
+32 阿里巴巴·沙尔贾 / 魔笛 MAGI
+MyAnimeList《魔笛 MAGI》角色资料
+https://myanimelist.net/character/42501/Alibaba_Saluja
+33 摩尔迦娜 / 魔笛 MAGI
+MyAnimeList《魔笛 MAGI》角色资料
+https://myanimelist.net/character/43121/Morgiana
+34 维多利加·德·布洛瓦 / GOSICK
+MyAnimeList《GOSICK》角色资料
+https://myanimelist.net/character/20170/Victorique_de_Blois
+35 奇犽·揍敌客 / 全职猎人
+MyAnimeList《全职猎人》角色资料
+https://myanimelist.net/character/27/Killua_Zoldyck
+36 L / 死亡笔记
+MyAnimeList《死亡笔记》角色资料
+https://myanimelist.net/character/71/L_Lawliet
+37 艾伦·耶格尔 / 进击的巨人
+MyAnimeList《进击的巨人》角色资料
+https://myanimelist.net/character/40882/Eren_Yeager
+38 Ash / 彩虹六号：围攻
+Ubisoft《彩虹六号：围攻》Ash 官方角色介绍
+https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ash
+39 杉崎友也 / 夏日幽灵
+MyAnimeList《夏日幽灵》角色资料
+https://myanimelist.net/character/199179/Tomoya_Sugisaki
+40 春川葵 / 夏日幽灵
+MyAnimeList《夏日幽灵》角色资料
+https://myanimelist.net/character/199181/Aoi_Harukawa
+41 九头龙八一 / 龙王的工作！
+MyAnimeList《龙王的工作！》角色资料
+https://myanimelist.net/character/144049/Yaichi_Kuzuryuu
+42 神锅步梦 / 龙王的工作！
+MyAnimeList《龙王的工作！》角色资料
+https://myanimelist.net/character/157874/Ayumu_Kannabe
+43 洛琪希·米格路迪亚 / 无职转生
+MyAnimeList《无职转生》角色资料
+https://myanimelist.net/character/111341/Roxy_Migurdia
+44 矢泽妮可 / Love Live! 学园偶像计划
+MyAnimeList《Love Live! 学园偶像计划》角色资料
+https://myanimelist.net/character/46163/Niko_Yazawa
+45 土间埋 / 干物妹！小埋
+MyAnimeList《干物妹！小埋》角色资料
+https://myanimelist.net/character/92797/Umaru_Doma
+46 安琪·艾玛 / 86－不存在的战区－
+MyAnimeList《86－不存在的战区－》角色资料
+https://myanimelist.net/character/185972/Anju_Emma
+47 希耶提 / 碧蓝幻想 / 碧蓝幻想 Relink
+Cygames《碧蓝幻想 Relink》希耶提官方立绘
+https://relink.granbluefantasy.jp/en/characters/detail?chara=seofon
+48 杰克霜精 / 真·女神转生系列
+MyAnimeList《真·女神转生系列》角色资料
+https://myanimelist.net/character/173693/Jack_Frost
+49 男主人公（女神异闻录3） / 女神异闻录3
+MyAnimeList《女神异闻录3》角色资料
+https://myanimelist.net/character/6203/Makoto_Yuuki
+50 天野远子 / 文学少女
+MyAnimeList《文学少女》角色资料
+https://myanimelist.net/character/28451/Tooko_Amano
+51 宇智波鼬 / 火影忍者
+MyAnimeList《火影忍者》角色资料
+https://myanimelist.net/character/14/Itachi_Uchiha
+52 中岛敦 / 文豪野犬
+MyAnimeList《文豪野犬》角色资料
+https://myanimelist.net/character/125055/Atsushi_Nakajima
+53 鲁鲁修·兰佩路基 / Code Geass 反叛的鲁鲁修
+MyAnimeList《Code Geass 反叛的鲁鲁修》角色资料
+https://myanimelist.net/character/417/Lelouch_Lamperouge
+54 C.C. / Code Geass 反叛的鲁鲁修
+MyAnimeList《Code Geass 反叛的鲁鲁修》角色资料
+https://myanimelist.net/character/1111/CC
+55 夜神月 / 死亡笔记
+MyAnimeList《死亡笔记》角色资料
+https://myanimelist.net/character/80/Light_Yagami
+56 琉克 / 死亡笔记
+MyAnimeList《死亡笔记》角色资料
+https://myanimelist.net/character/75/Ryuk
+57 D-Boy（相羽高也） / 宇宙骑士利刃
+MyAnimeList《宇宙骑士利刃》角色资料
+https://myanimelist.net/character/6772/Takaya_Aiba
+58 里克·多拉 / 游戏人生 零
+MyAnimeList《游戏人生 零》角色资料
+https://myanimelist.net/character/117061/Riku_Dola
+59 凑友希娜 / BanG Dream!
+MyAnimeList《BanG Dream!》角色资料
+https://myanimelist.net/character/149518/Yukina_Minato
+60 亚可·卡嘉莉 / 小魔女学园
+MyAnimeList《小魔女学园》角色资料
+https://myanimelist.net/character/81645/Atsuko_Kagari
+61 犬夜叉 / 犬夜叉
+MyAnimeList《犬夜叉》角色资料
+https://myanimelist.net/character/1353/Inuyasha
